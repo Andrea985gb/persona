@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación de Base de Datos: Personas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px 8px 0 0;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        .table-definition {
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        .table-definition h3 {
+            margin-top: 0;
+            color: #28a745;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            padding: 5px 0;
+            border-bottom: 1px dotted #eee;
+        }
+        ul li:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📄 Documentación de Base de Datos</h1>
+        <p>Modelo para el registro de Personas, Departamentos y Municipios</p>
+    </header>
+
+    <div class="container">
+        <h2>🛠️ Requerimientos y Tareas Principales</h2>
+        <ul>
+            <li>**Objetivo Principal:** Crear una base de datos para registro de personas.</li>
+            <li>Crear la base de datos y las tablas.</li>
+            <li>Configurar el **ID** de cada tabla como **Llave Primaria**.</li>
+            <li>**Datos Iniciales Requeridos:**
+                <ul>
+                    <li>Agregar **10** personas.</li>
+                    <li>Agregar **8** departamentos.</li>
+                   <li>Agregar **5** municipios.</li>
+                </ul>
+            </li>
+            <li>**Tareas de Mantenimiento:**
+                <ul>
+                    <li>Actualizar un dato de cada tabla.</li>
+                    <li>Eliminar un dato de cada tabla.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <hr>
+
+        <h2>📊 Definición de Tablas</h2>
+
+        <div class="table-definition">
+            [cite_start]<h3>Tabla: Personas [cite: 3]</h3>
+            <ul>
+                <li>**Dpi** (Documento Personal de Identificación) - *Llave Primaria*</li>
+                <li>**nombre**</li>
+                <li>**correo**</li>
+                <li>**dirección**</li>
+            </ul>
+        </div>
+
+        <div class="table-definition">
+            <h3>Tabla: Departamentos</h3>
+            <ul>
+                <li>**Id** - *Llave Primaria*</li>
+                <li>**nombre**</li>
+                <li>**descripción**</li>
+            </ul>
+        </div>
+
+        <div class="table-definition">
+            <h3>Tabla: Municipios</h3>
+            <ul>
+                <li>**Id** - *Llave Primaria*</li>
+                <li>**nombre**</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
